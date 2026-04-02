@@ -1,0 +1,17 @@
+name: flutter_secure_dotenv
+id: ari:cloud:compass:0446f4ee-dd15-495c-b8a3-baeffe105c8a:component/ccf2b05a-6317-4110-b317-13883f1363c3/2abc5564-7d96-4f7e-9337-3557fcb6bb0c
+description: Package to securely manage environment variables and perform AES encryption/decryption in Flutter and Dart.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/expatfile/flutter_secure_dotenv
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+  - synced-with-jsm
+customFields: null
